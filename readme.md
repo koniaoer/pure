@@ -137,6 +137,14 @@ Automatic terminal title management can be disabled if you want to set your own 
 
 `zstyle :prompt:pure:title show no`
 
+Individual preprompt parts can be removed while keeping the rest of the Git integration and prompt intact:
+
+```sh
+zstyle :prompt:pure:git:action show no
+zstyle :prompt:pure:git:arrow show no
+zstyle :prompt:pure:execution_time show no
+```
+
 ## Customization
 
 Pure supports a hook function for adding custom content to the prompt. Define a function called `prompt_pure_precustom` in your `.zshrc` (after `prompt pure`) to set custom prefix and suffix segments on the preprompt line:
