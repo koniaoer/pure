@@ -186,17 +186,17 @@ prompt_pure_preprompt_render() {
 	psvar[15]=${prompt_pure_git_dirty}
 
 	# psvar[16]: Git action (rebase/merge).
-	psvar[16]=${prompt_pure_vcs_info[action]}
+	psvar[16]=; zstyle -T ":prompt:pure:git:action" show && psvar[16]=${prompt_pure_vcs_info[action]}
 
 	# psvar[17]: Git arrows (push/pull).
-	psvar[17]=${prompt_pure_git_arrows}
+	psvar[17]=; zstyle -T ":prompt:pure:git:arrow" show && psvar[17]=${prompt_pure_git_arrows}
 
 	# psvar[18]: Git stash symbol.
 	psvar[18]=
 	[[ -n $prompt_pure_git_stash ]] && psvar[18]=${PURE_GIT_STASH_SYMBOL-≡}
 
 	# psvar[19]: Command execution time.
-	psvar[19]=${prompt_pure_cmd_exec_time}
+	psvar[19]=; zstyle -T ":prompt:pure:execution_time" show && psvar[19]=${prompt_pure_cmd_exec_time}
 
 	# psvar[21]: Node.js version.
 	psvar[21]=
